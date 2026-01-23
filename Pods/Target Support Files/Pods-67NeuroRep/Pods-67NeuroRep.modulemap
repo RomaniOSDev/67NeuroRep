@@ -1,0 +1,6 @@
+framework module Pods_67NeuroRep {
+  umbrella header "Pods-67NeuroRep-umbrella.h"
+
+  export *
+  module * { export * }
+}
