@@ -181,13 +181,13 @@ struct SettingsView: View {
     }
     
     private func openPrivacyPolicy() {
-        if let url = URL(string: "https://example.com/privacy-policy") {
+        if let url = URL(string: "https://www.termsfeed.com/live/ceb83dab-81bd-4fdb-84b4-e704ed3921b6") {
             UIApplication.shared.open(url)
         }
     }
     
     private func openTermsOfService() {
-        if let url = URL(string: "https://example.com/terms-of-service") {
+        if let url = URL(string: "https://www.termsfeed.com/live/1be0b679-9e3c-4d63-b731-4001d1bb01bf") {
             UIApplication.shared.open(url)
         }
     }

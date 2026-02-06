@@ -3,29 +3,105 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		7403ACDF2F3654A8002FAF54 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7403ACD52F3654A8002FAF54 /* Assets.xcassets */; };
+		7403ACE12F3654A8002FAF54 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7403ACD92F3654A8002FAF54 /* LaunchScreen.storyboard */; };
+		7403ACE22F3654A8002FAF54 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7403ACDB2F3654A8002FAF54 /* Main.storyboard */; };
+		7403ACE32F3654A8002FAF54 /* Color+NeuroRep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACAA2F3654A8002FAF54 /* Color+NeuroRep.swift */; };
+		7403ACE42F3654A8002FAF54 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACAC2F3654A8002FAF54 /* AudioManager.swift */; };
+		7403ACE52F3654A8002FAF54 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACAD2F3654A8002FAF54 /* DataManager.swift */; };
+		7403ACE62F3654A8002FAF54 /* TempoTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACAE2F3654A8002FAF54 /* TempoTimer.swift */; };
+		7403ACE72F3654A8002FAF54 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB02F3654A8002FAF54 /* Achievement.swift */; };
+		7403ACE82F3654A8002FAF54 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB12F3654A8002FAF54 /* Exercise.swift */; };
+		7403ACE92F3654A8002FAF54 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB22F3654A8002FAF54 /* Settings.swift */; };
+		7403ACEA2F3654A8002FAF54 /* WorkoutProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB32F3654A8002FAF54 /* WorkoutProgram.swift */; };
+		7403ACEB2F3654A8002FAF54 /* AchievementsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB52F3654A8002FAF54 /* AchievementsViewModel.swift */; };
+		7403ACEC2F3654A8002FAF54 /* ActiveRepViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB62F3654A8002FAF54 /* ActiveRepViewModel.swift */; };
+		7403ACED2F3654A8002FAF54 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB72F3654A8002FAF54 /* HomeViewModel.swift */; };
+		7403ACEE2F3654A8002FAF54 /* LibraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB82F3654A8002FAF54 /* LibraryViewModel.swift */; };
+		7403ACEF2F3654A8002FAF54 /* ProgramsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACB92F3654A8002FAF54 /* ProgramsViewModel.swift */; };
+		7403ACF02F3654A8002FAF54 /* RepQualityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACBA2F3654A8002FAF54 /* RepQualityViewModel.swift */; };
+		7403ACF12F3654A8002FAF54 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACBB2F3654A8002FAF54 /* StatisticsViewModel.swift */; };
+		7403ACF22F3654A8002FAF54 /* TempoBuilderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACBC2F3654A8002FAF54 /* TempoBuilderViewModel.swift */; };
+		7403ACF32F3654A8002FAF54 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACBE2F3654A8002FAF54 /* CheckLink.swift */; };
+		7403ACF42F3654A8002FAF54 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACBF2F3654A8002FAF54 /* InternetViewController.swift */; };
+		7403ACF52F3654A8002FAF54 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC02F3654A8002FAF54 /* LoaderViewController.swift */; };
+		7403ACF62F3654A8002FAF54 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC22F3654A8002FAF54 /* AchievementsView.swift */; };
+		7403ACF72F3654A8002FAF54 /* ActiveRepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC32F3654A8002FAF54 /* ActiveRepView.swift */; };
+		7403ACF82F3654A8002FAF54 /* CreateProgramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC42F3654A8002FAF54 /* CreateProgramView.swift */; };
+		7403ACF92F3654A8002FAF54 /* CustomExerciseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC52F3654A8002FAF54 /* CustomExerciseView.swift */; };
+		7403ACFA2F3654A8002FAF54 /* ExerciseLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC62F3654A8002FAF54 /* ExerciseLibraryView.swift */; };
+		7403ACFB2F3654A8002FAF54 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC72F3654A8002FAF54 /* HomeView.swift */; };
+		7403ACFC2F3654A8002FAF54 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC82F3654A8002FAF54 /* MainTabView.swift */; };
+		7403ACFD2F3654A8002FAF54 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACC92F3654A8002FAF54 /* OnboardingView.swift */; };
+		7403ACFE2F3654A8002FAF54 /* PhaseBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACCA2F3654A8002FAF54 /* PhaseBackgroundView.swift */; };
+		7403ACFF2F3654A8002FAF54 /* PhaseIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACCB2F3654A8002FAF54 /* PhaseIndicatorView.swift */; };
+		7403AD002F3654A8002FAF54 /* ProgramDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACCC2F3654A8002FAF54 /* ProgramDetailView.swift */; };
+		7403AD012F3654A8002FAF54 /* ProgramsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACCD2F3654A8002FAF54 /* ProgramsView.swift */; };
+		7403AD022F3654A8002FAF54 /* RecoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACCE2F3654A8002FAF54 /* RecoveryView.swift */; };
+		7403AD032F3654A8002FAF54 /* RepQualityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACCF2F3654A8002FAF54 /* RepQualityView.swift */; };
+		7403AD042F3654A8002FAF54 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACD02F3654A8002FAF54 /* SettingsView.swift */; };
+		7403AD052F3654A8002FAF54 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACD12F3654A8002FAF54 /* StatisticsView.swift */; };
+		7403AD062F3654A8002FAF54 /* TempoBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACD22F3654A8002FAF54 /* TempoBuilderView.swift */; };
+		7403AD072F3654A8002FAF54 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACD42F3654A8002FAF54 /* AppDelegate.swift */; };
+		7403AD082F3654A8002FAF54 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACD62F3654A8002FAF54 /* ContentView.swift */; };
+		7403AD092F3654A8002FAF54 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACDC2F3654A8002FAF54 /* SceneDelegate.swift */; };
+		7403AD0A2F3654A8002FAF54 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7403ACDD2F3654A8002FAF54 /* ViewController.swift */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		1FF843093F97679FBFA54F4E /* Pods_67NeuroRep.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_67NeuroRep.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		344359E385D4B23A341327D3 /* Pods-67NeuroRep.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-67NeuroRep.debug.xcconfig"; path = "Target Support Files/Pods-67NeuroRep/Pods-67NeuroRep.debug.xcconfig"; sourceTree = "<group>"; };
+		7403ACAA2F3654A8002FAF54 /* Color+NeuroRep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+NeuroRep.swift"; sourceTree = "<group>"; };
+		7403ACAC2F3654A8002FAF54 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		7403ACAD2F3654A8002FAF54 /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		7403ACAE2F3654A8002FAF54 /* TempoTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoTimer.swift; sourceTree = "<group>"; };
+		7403ACB02F3654A8002FAF54 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		7403ACB12F3654A8002FAF54 /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exercise.swift; sourceTree = "<group>"; };
+		7403ACB22F3654A8002FAF54 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		7403ACB32F3654A8002FAF54 /* WorkoutProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutProgram.swift; sourceTree = "<group>"; };
+		7403ACB52F3654A8002FAF54 /* AchievementsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsViewModel.swift; sourceTree = "<group>"; };
+		7403ACB62F3654A8002FAF54 /* ActiveRepViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveRepViewModel.swift; sourceTree = "<group>"; };
+		7403ACB72F3654A8002FAF54 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		7403ACB82F3654A8002FAF54 /* LibraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViewModel.swift; sourceTree = "<group>"; };
+		7403ACB92F3654A8002FAF54 /* ProgramsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramsViewModel.swift; sourceTree = "<group>"; };
+		7403ACBA2F3654A8002FAF54 /* RepQualityViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepQualityViewModel.swift; sourceTree = "<group>"; };
+		7403ACBB2F3654A8002FAF54 /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		7403ACBC2F3654A8002FAF54 /* TempoBuilderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoBuilderViewModel.swift; sourceTree = "<group>"; };
+		7403ACBE2F3654A8002FAF54 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		7403ACBF2F3654A8002FAF54 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		7403ACC02F3654A8002FAF54 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		7403ACC22F3654A8002FAF54 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		7403ACC32F3654A8002FAF54 /* ActiveRepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveRepView.swift; sourceTree = "<group>"; };
+		7403ACC42F3654A8002FAF54 /* CreateProgramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateProgramView.swift; sourceTree = "<group>"; };
+		7403ACC52F3654A8002FAF54 /* CustomExerciseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomExerciseView.swift; sourceTree = "<group>"; };
+		7403ACC62F3654A8002FAF54 /* ExerciseLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLibraryView.swift; sourceTree = "<group>"; };
+		7403ACC72F3654A8002FAF54 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		7403ACC82F3654A8002FAF54 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		7403ACC92F3654A8002FAF54 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		7403ACCA2F3654A8002FAF54 /* PhaseBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhaseBackgroundView.swift; sourceTree = "<group>"; };
+		7403ACCB2F3654A8002FAF54 /* PhaseIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhaseIndicatorView.swift; sourceTree = "<group>"; };
+		7403ACCC2F3654A8002FAF54 /* ProgramDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramDetailView.swift; sourceTree = "<group>"; };
+		7403ACCD2F3654A8002FAF54 /* ProgramsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramsView.swift; sourceTree = "<group>"; };
+		7403ACCE2F3654A8002FAF54 /* RecoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryView.swift; sourceTree = "<group>"; };
+		7403ACCF2F3654A8002FAF54 /* RepQualityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepQualityView.swift; sourceTree = "<group>"; };
+		7403ACD02F3654A8002FAF54 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7403ACD12F3654A8002FAF54 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		7403ACD22F3654A8002FAF54 /* TempoBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoBuilderView.swift; sourceTree = "<group>"; };
+		7403ACD42F3654A8002FAF54 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7403ACD52F3654A8002FAF54 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7403ACD62F3654A8002FAF54 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7403ACD72F3654A8002FAF54 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7403ACD82F3654A8002FAF54 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7403ACDA2F3654A8002FAF54 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		7403ACDC2F3654A8002FAF54 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		7403ACDD2F3654A8002FAF54 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		740D85D82F23AA4900419479 /* 67NeuroRep.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 67NeuroRep.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B56ADC9C2720046238651D6E /* Pods-67NeuroRep.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-67NeuroRep.release.xcconfig"; path = "Target Support Files/Pods-67NeuroRep/Pods-67NeuroRep.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		740D86122F23AAAD00419479 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 740D85D72F23AA4900419479 /* 67NeuroRep */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		740D860A2F23AAAD00419479 /* 67NeuroRep */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (740D86122F23AAAD00419479 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = 67NeuroRep; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		740D85D52F23AA4900419479 /* Frameworks */ = {
@@ -46,10 +122,109 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		7403ACAB2F3654A8002FAF54 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				7403ACAA2F3654A8002FAF54 /* Color+NeuroRep.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		7403ACAF2F3654A8002FAF54 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				7403ACAC2F3654A8002FAF54 /* AudioManager.swift */,
+				7403ACAD2F3654A8002FAF54 /* DataManager.swift */,
+				7403ACAE2F3654A8002FAF54 /* TempoTimer.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		7403ACB42F3654A8002FAF54 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7403ACB02F3654A8002FAF54 /* Achievement.swift */,
+				7403ACB12F3654A8002FAF54 /* Exercise.swift */,
+				7403ACB22F3654A8002FAF54 /* Settings.swift */,
+				7403ACB32F3654A8002FAF54 /* WorkoutProgram.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7403ACBD2F3654A8002FAF54 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				7403ACB52F3654A8002FAF54 /* AchievementsViewModel.swift */,
+				7403ACB62F3654A8002FAF54 /* ActiveRepViewModel.swift */,
+				7403ACB72F3654A8002FAF54 /* HomeViewModel.swift */,
+				7403ACB82F3654A8002FAF54 /* LibraryViewModel.swift */,
+				7403ACB92F3654A8002FAF54 /* ProgramsViewModel.swift */,
+				7403ACBA2F3654A8002FAF54 /* RepQualityViewModel.swift */,
+				7403ACBB2F3654A8002FAF54 /* StatisticsViewModel.swift */,
+				7403ACBC2F3654A8002FAF54 /* TempoBuilderViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7403ACC12F3654A8002FAF54 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				7403ACBE2F3654A8002FAF54 /* CheckLink.swift */,
+				7403ACBF2F3654A8002FAF54 /* InternetViewController.swift */,
+				7403ACC02F3654A8002FAF54 /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		7403ACD32F3654A8002FAF54 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7403ACC12F3654A8002FAF54 /* LoadingView */,
+				7403ACC22F3654A8002FAF54 /* AchievementsView.swift */,
+				7403ACC32F3654A8002FAF54 /* ActiveRepView.swift */,
+				7403ACC42F3654A8002FAF54 /* CreateProgramView.swift */,
+				7403ACC52F3654A8002FAF54 /* CustomExerciseView.swift */,
+				7403ACC62F3654A8002FAF54 /* ExerciseLibraryView.swift */,
+				7403ACC72F3654A8002FAF54 /* HomeView.swift */,
+				7403ACC82F3654A8002FAF54 /* MainTabView.swift */,
+				7403ACC92F3654A8002FAF54 /* OnboardingView.swift */,
+				7403ACCA2F3654A8002FAF54 /* PhaseBackgroundView.swift */,
+				7403ACCB2F3654A8002FAF54 /* PhaseIndicatorView.swift */,
+				7403ACCC2F3654A8002FAF54 /* ProgramDetailView.swift */,
+				7403ACCD2F3654A8002FAF54 /* ProgramsView.swift */,
+				7403ACCE2F3654A8002FAF54 /* RecoveryView.swift */,
+				7403ACCF2F3654A8002FAF54 /* RepQualityView.swift */,
+				7403ACD02F3654A8002FAF54 /* SettingsView.swift */,
+				7403ACD12F3654A8002FAF54 /* StatisticsView.swift */,
+				7403ACD22F3654A8002FAF54 /* TempoBuilderView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7403ACDE2F3654A8002FAF54 /* 67NeuroRep */ = {
+			isa = PBXGroup;
+			children = (
+				7403ACAB2F3654A8002FAF54 /* Extensions */,
+				7403ACAF2F3654A8002FAF54 /* Managers */,
+				7403ACB42F3654A8002FAF54 /* Models */,
+				7403ACBD2F3654A8002FAF54 /* ViewModels */,
+				7403ACD32F3654A8002FAF54 /* Views */,
+				7403ACD42F3654A8002FAF54 /* AppDelegate.swift */,
+				7403ACD52F3654A8002FAF54 /* Assets.xcassets */,
+				7403ACD62F3654A8002FAF54 /* ContentView.swift */,
+				7403ACD72F3654A8002FAF54 /* Info.plist */,
+				7403ACD92F3654A8002FAF54 /* LaunchScreen.storyboard */,
+				7403ACDB2F3654A8002FAF54 /* Main.storyboard */,
+				7403ACDC2F3654A8002FAF54 /* SceneDelegate.swift */,
+				7403ACDD2F3654A8002FAF54 /* ViewController.swift */,
+			);
+			path = 67NeuroRep;
+			sourceTree = "<group>";
+		};
 		740D85CF2F23AA4900419479 = {
 			isa = PBXGroup;
 			children = (
-				740D860A2F23AAAD00419479 /* 67NeuroRep */,
+				7403ACDE2F3654A8002FAF54 /* 67NeuroRep */,
 				740D85D92F23AA4900419479 /* Products */,
 				E6311C6AC0C5A9943FA2C42F /* Pods */,
 				03A310EEB17C6CEC0E3C0561 /* Frameworks */,
@@ -88,9 +263,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				740D860A2F23AAAD00419479 /* 67NeuroRep */,
 			);
 			name = 67NeuroRep;
 			productName = 67NeuroRep;
@@ -135,6 +307,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7403ACDF2F3654A8002FAF54 /* Assets.xcassets in Resources */,
+				7403ACE12F3654A8002FAF54 /* LaunchScreen.storyboard in Resources */,
+				7403ACE22F3654A8002FAF54 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,10 +345,69 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7403ACE32F3654A8002FAF54 /* Color+NeuroRep.swift in Sources */,
+				7403ACE42F3654A8002FAF54 /* AudioManager.swift in Sources */,
+				7403ACE52F3654A8002FAF54 /* DataManager.swift in Sources */,
+				7403ACE62F3654A8002FAF54 /* TempoTimer.swift in Sources */,
+				7403ACE72F3654A8002FAF54 /* Achievement.swift in Sources */,
+				7403ACE82F3654A8002FAF54 /* Exercise.swift in Sources */,
+				7403ACE92F3654A8002FAF54 /* Settings.swift in Sources */,
+				7403ACEA2F3654A8002FAF54 /* WorkoutProgram.swift in Sources */,
+				7403ACEB2F3654A8002FAF54 /* AchievementsViewModel.swift in Sources */,
+				7403ACEC2F3654A8002FAF54 /* ActiveRepViewModel.swift in Sources */,
+				7403ACED2F3654A8002FAF54 /* HomeViewModel.swift in Sources */,
+				7403ACEE2F3654A8002FAF54 /* LibraryViewModel.swift in Sources */,
+				7403ACEF2F3654A8002FAF54 /* ProgramsViewModel.swift in Sources */,
+				7403ACF02F3654A8002FAF54 /* RepQualityViewModel.swift in Sources */,
+				7403ACF12F3654A8002FAF54 /* StatisticsViewModel.swift in Sources */,
+				7403ACF22F3654A8002FAF54 /* TempoBuilderViewModel.swift in Sources */,
+				7403ACF32F3654A8002FAF54 /* CheckLink.swift in Sources */,
+				7403ACF42F3654A8002FAF54 /* InternetViewController.swift in Sources */,
+				7403ACF52F3654A8002FAF54 /* LoaderViewController.swift in Sources */,
+				7403ACF62F3654A8002FAF54 /* AchievementsView.swift in Sources */,
+				7403ACF72F3654A8002FAF54 /* ActiveRepView.swift in Sources */,
+				7403ACF82F3654A8002FAF54 /* CreateProgramView.swift in Sources */,
+				7403ACF92F3654A8002FAF54 /* CustomExerciseView.swift in Sources */,
+				7403ACFA2F3654A8002FAF54 /* ExerciseLibraryView.swift in Sources */,
+				7403ACFB2F3654A8002FAF54 /* HomeView.swift in Sources */,
+				7403ACFC2F3654A8002FAF54 /* MainTabView.swift in Sources */,
+				7403ACFD2F3654A8002FAF54 /* OnboardingView.swift in Sources */,
+				7403ACFE2F3654A8002FAF54 /* PhaseBackgroundView.swift in Sources */,
+				7403ACFF2F3654A8002FAF54 /* PhaseIndicatorView.swift in Sources */,
+				7403AD002F3654A8002FAF54 /* ProgramDetailView.swift in Sources */,
+				7403AD012F3654A8002FAF54 /* ProgramsView.swift in Sources */,
+				7403AD022F3654A8002FAF54 /* RecoveryView.swift in Sources */,
+				7403AD032F3654A8002FAF54 /* RepQualityView.swift in Sources */,
+				7403AD042F3654A8002FAF54 /* SettingsView.swift in Sources */,
+				7403AD052F3654A8002FAF54 /* StatisticsView.swift in Sources */,
+				7403AD062F3654A8002FAF54 /* TempoBuilderView.swift in Sources */,
+				7403AD072F3654A8002FAF54 /* AppDelegate.swift in Sources */,
+				7403AD082F3654A8002FAF54 /* ContentView.swift in Sources */,
+				7403AD092F3654A8002FAF54 /* SceneDelegate.swift in Sources */,
+				7403AD0A2F3654A8002FAF54 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		7403ACD92F3654A8002FAF54 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7403ACD82F3654A8002FAF54 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		7403ACDB2F3654A8002FAF54 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7403ACDA2F3654A8002FAF54 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		740D85EC2F23AA4B00419479 /* Debug */ = {
@@ -186,6 +420,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 67NeuroRep/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "H-NeuroRep";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -197,7 +432,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-7NeuroRep";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ben.hn34r0r5p;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -223,6 +458,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 67NeuroRep/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "H-NeuroRep";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -234,7 +470,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-7NeuroRep";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ben.hn34r0r5p;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
